@@ -61,7 +61,8 @@ app.post("/api/upload-resume", upload.single("resume"), async (req, res) => {
 
 if (req.file.mimetype === "application/pdf") {
   const dataBuffer = fs.readFileSync(req.file.path);
-  const pdfData = await pdfParse.default(dataBuffer);
+  const pdfData = await pdfParse(dataBuffer);
+
   text = pdfData.text;
 } else if (
   req.file.mimetype ===
