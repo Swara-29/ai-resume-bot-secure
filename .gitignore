@@ -1,0 +1,10 @@
+# Backend
+backend/node_modules/
+backend/uploads/
+backend/.env
+
+# Frontend
+frontend/node_modules/
+
+# General
+.env
