@@ -49,6 +49,14 @@ app.post("/api/chat", async (req, res) => {
   }
 });
 
+app.post("/ask", (req, res) => {
+  console.log("🔥 /ask HIT");
+  console.log("Body:", req.body);
+
+  res.json({ message: "Route working" });
+});
+
+
 // Resume upload
 app.post("/api/upload-resume", upload.single("resume"), async (req, res) => {
   const { sessionId } = req.body;
